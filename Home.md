@@ -33,3 +33,4 @@ The script can be used to:
 * An extra OAR for evaluation
 * Automatic copy of structures from main plan to 4D phases
 * A progress bar while calculating
+* Add course name to plan name in the selection box
