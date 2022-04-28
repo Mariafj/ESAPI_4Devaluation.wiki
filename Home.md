@@ -1,13 +1,11 @@
-===4D script===
-
-==Introduction to the 4D evaluation script==
+# Introduction to the 4D evaluation script
 The script can be used to:
 * Automatical recalculation of a proton, IMRT or VMAT plan on all phases of a 4D
 * Perform a simple evaluation on plans calculated on all phases of a 4D
 * Export of DVHs from the main plan and phase plans.
 * '''The script is still under development. Each clinic must perform their own quality assurance of script. We do not take responsibility for any bugs or errors that may occur.'''
 
-== Workflow ==
+# Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not nessesary.
 * Run the script '''...\Evaluering4D_v3.esapi.dll'''.
 * Choose the treatment plan in the dropdown-menu and press '''Select plan'''.
@@ -22,13 +20,16 @@ The script can be used to:
 * The section'''Errors and messages''' will write out messages and/or errors.
 * Close the window manually. If there are new plans calculated they have to be saved by the user in the main Eclipse window.
 
-::[[Fil:Evaluering4D.PNG|400px]]
+![Evaluering4D](https://user-images.githubusercontent.com/23094582/165740315-652fde94-0301-43d9-829a-0284110e4881.png)
 
-== Tips, tricks and known issues ==
+#  Tips, tricks and known issues
 * VMAT plans are very slow.
 * Only the two buttons '''Create and evaluate: Prepare images''' and '''Create and evaluate: Create plans''' will write to the database.
 * If AcurosPT is used, the plans will only be copied and not calculated if there is no materials table selected.
 * When 4D phases are automatically found the DCPT specific strings are used. These are defined in the method: "SelectPlan_Click"
 
-== TODO list ==
-* Make the script run on another thread and make a progressbar
+# Update spring 2022
+* GPU calculation for VMAT
+* An extra OAR for evaluation
+* Automatic copy of structures from main plan to 4D phases
+* A progress bar while calculating
