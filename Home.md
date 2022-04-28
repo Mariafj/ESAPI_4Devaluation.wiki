@@ -5,6 +5,10 @@ The script can be used to:
 * Export of DVHs from the main plan and phase plans.
 * '''The script is still under development. Each clinic must perform their own quality assurance of script. We do not take responsibility for any bugs or errors that may occur.'''
 
+# Technical requirements
+* Varian Eclipse version 16.1
+* Proton or photon calculation license
+
 # Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not nessesary.
 * Run the script '''...\Evaluering4D_v3.esapi.dll'''.
