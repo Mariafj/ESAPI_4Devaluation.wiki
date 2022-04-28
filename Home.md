@@ -6,6 +6,7 @@ The script can be used to:
 * '''The script is still under development. Each clinic must perform their own quality assurance of script. We do not take responsibility for any bugs or errors that may occur.'''
 
 # Technical requirements
+* Binary Varian ESAPI script developed at the Danish centre for particle therapy under the MIT license.
 * Varian Eclipse version 16.1
 * Proton or photon calculation license
 
