@@ -32,9 +32,9 @@ The script can be used to:
 * VMAT plans are very slow.
 * Only the two buttons Create and evaluate: Prepare images and Create and evaluate: Create plans' will write to the database.
 * If AcurosPT is used, the plans will only be copied and not calculated if there is no materials table selected.
-* When 4D phases are automatically found the DCPT specific strings are used. These are defined in the method: "SelectPlan_Click"
+* When 4D phases are automatically found the DCPT specific strings are used. These are defined in the method: SelectPlan_Click.
 
-# Incomming update spring 2022
+# Incomming update mid 2022
 * GPU calculation for VMAT
 * An extra OAR for evaluation
 * Automatic copy of structures from main plan to 4D phases
