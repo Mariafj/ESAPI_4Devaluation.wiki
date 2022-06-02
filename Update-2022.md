@@ -1,15 +1,10 @@
-# Introduction to the 4D evaluation script
-The script can be used to:
-* Automatical recalculation of a proton, IMRT or VMAT plan on all phases of a 4D
-* Perform a simple evaluation on plans calculated on all phases of a 4D
-* Export of DVHs from the main plan and phase plans.
-* **The script is still under development. Each clinic must perform its own quality assurance of script. We do not take responsibility for any bugs or errors that may occur.**
-
-# Technical requirements
-* Binary Varian ESAPI script developed at the Danish Centre for particle therapy under the MIT license.
-* Varian Eclipse version 16.1
-* Proton or photon calculation license
-* The code must be compiled before it can run.
+# Updates implemented in 2022
+* An extra OAR has been added to the evaluation
+* The UI is updated after each calculation on a 4D phase
+* If a 4D phase has no structure set, it will be created and the BODY structure is automatically copied from he main structure et to the 4D phase.
+* The overwritten structures can now be both copied to the 4D phases and overwritten at the same time.
+* The course name is added to the combo box, making it easier to determine which plan is selected
+* The "edit patient" line has been moved to the button where the editations are made.
 
 # Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not necessary.
@@ -33,11 +28,3 @@ The script can be used to:
 * Only the two buttons Create and evaluate: Prepare images and Create and evaluate: Create plans' will write to the database.
 * If AcurosPT is used, the plans will only be copied and not calculated if there is no materials table selected.
 * When 4D phases are automatically found the DCPT specific strings are used. These are defined in the method: SelectPlan_Click.
-
-# Incomming update mid 2022
-* GPU calculation for VMAT
-* An extra OAR for evaluation
-* Automatic copy of structures from main plan to 4D phases
-* A progress bar while calculating
-* Add course name to plan name in the selection box
-* Move "edit patient" to the button functions.
