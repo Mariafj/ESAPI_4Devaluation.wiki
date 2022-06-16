@@ -21,4 +21,5 @@
 * The section Errors and messages will write out messages and/or errors.
 * Close the window manually. If there are new plans calculated they have to be saved by the user in the main Eclipse window.
 
-![Evaluering4D](https://user-images.githubusercontent.com/23094582/165740315-652fde94-0301-43d9-829a-0284110e4881.png)
+![Billede1](https://user-images.githubusercontent.com/23094582/174088484-45e685bf-0882-44a9-819d-257203335b56.png)
+
