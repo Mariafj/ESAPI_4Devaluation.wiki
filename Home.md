@@ -1,6 +1,6 @@
 # Introduction to the 4D evaluation script
 The script can be used to:
-* Automatical recalculation of a proton, IMRT or VMAT plan on all phases of a 4D
+* Automatic recalculation of a proton, IMRT or VMAT plan on all phases of a 4D
 * Perform a simple evaluation on plans calculated on all phases of a 4D
 * Export of DVHs from the main plan and phase plans.
 * **The script is still under development. Each clinic must perform its own quality assurance of script. We do not take responsibility for any bugs or errors that may occur.**
