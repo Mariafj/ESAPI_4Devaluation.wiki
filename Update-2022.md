@@ -1,8 +1,9 @@
 # Updates implemented in 2022
-* An extra OAR has been added to the evaluation
-* The UI is updated after each calculation on a 4D phase
-* If a 4D phase has no structure set, it will be created and the BODY structure is automatically copied from he main structure et to the 4D phase.
-* The overwritten structures can now be both copied to the 4D phases and overwritten at the same time.
+* Two extra OARs have been added to the evaluation
+* The UI is updating after each calculation on a 4D phase
+* If a 4D phase has no structure set, it will be created and the BODY structure is created
+* The body structure from the planning CT can be copied to all phases.
+* All overwritten structures can now be copied to the 4D phases and overwritten at the same time.
 * The course name is added to the combo box, making it easier to determine which plan is selected
 * The "edit patient" line has been moved to the button where the editations are made.
 
