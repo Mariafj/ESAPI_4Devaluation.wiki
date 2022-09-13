@@ -14,10 +14,10 @@
 * 2- Define CTV1, CTV2, OAR1 and OAR2 and define the prescribed dose to the CTVs and the evaluation dose to the OARs. This part can also be completely skipped.
 * Choose which 3D images that is to be used for each phase in the dropdown-menus under 4D image.
 * 3a- Press Select images if there already exists plans on the phases and you only wish to evaluate.
-** Select the plans for each phase and press Evaluate: Evaluate plans.
+* * Select the plans for each phase and press Evaluate: Evaluate plans.
 * 3b- Press Select images if the plan has to be copied to each phase and calculated.
-** Select if the script should try to create/copy the body structure, copy and overwrite all overwritten structures and set the calibration curve on each scan.
-** Press Create plans. All plans are now calculated. This can take a while, and the interface will update after each phase. But have patience. It seems VMAT plans are extremely slow. Go get some coffee.
+* * Select if the script should try to create/copy the body structure, copy and overwrite all overwritten structures and set the calibration curve on each scan.
+* * Press Create plans. All plans are now calculated. This can take a while, and the interface will update after each phase. But have patience. It seems VMAT plans are extremely slow. Go get some coffee.
 * Use Export DVHs to export DVHs. They will be exported for all structures and for the robust scenarios of the main plan.
 * The section Errors and messages will write out messages and/or errors.
 * Close the window manually. If there are new plans calculated they have to be saved by the user in the main Eclipse window.
