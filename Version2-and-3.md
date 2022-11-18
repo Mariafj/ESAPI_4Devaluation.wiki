@@ -1,4 +1,4 @@
-# Updates implemented in 2022
+Updates implemented in 2022
 * Three OARs have been added to the evaluation
 * The UI is updating after each calculation on a 4D phase
 * If a 4D phase has no structure set, it will be created and the BODY structure is created
