@@ -5,7 +5,8 @@
 * The body structure from the planning CT can be copied to all phases.
 * All overwritten structures can now be copied to the 4D phases and overwritten at the same time.
 * The course name is added to the combo box, making it easier to determine which plan is selected
-* The "edit patient" line has been moved to the button where the editations are made.
+* The "edit patient" line has been moved to the button where the changes are made.
+* Sumplans can be selected and evaluated
 
 # Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not necessary.
