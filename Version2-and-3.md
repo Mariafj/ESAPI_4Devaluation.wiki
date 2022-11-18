@@ -23,5 +23,5 @@ Updates implemented in 2022
 * The section Errors and messages will write out messages and/or errors.
 * Close the window manually. If there are new plans calculated they have to be saved by the user in the main Eclipse window.
 
-![Billede1](new4D.jpg)
+![Version2 and 3](https://github.com/Mariafj/ESAPI_4Devaluation/blob/Version3/new4D.jpg)
 
