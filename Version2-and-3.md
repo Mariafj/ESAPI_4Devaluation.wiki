@@ -8,6 +8,11 @@ Updates implemented in 2022
 * The "edit patient" line has been moved to the button where the changes are made.
 * Sumplans can be selected and evaluated
 
+Updates implemented in 2023
+* Three DVH-points have been added to the header of the DVH-text files
+* The method for rounding of numbers have been improved
+* A small bug leading the script to crash sometimes have been solved.
+
 # Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not necessary.
 * Run the script ...\Evaluering4D.esapi.dll.
