@@ -24,7 +24,7 @@ Updates implemented in 2023
 * 3b: Press Select images if the plan has to be copied to each phase and calculated.
 * * Select if the script should try to create/copy the body structure, copy and overwrite all overwritten structures and set the calibration curve on each scan.
 * * Press Create plans. All plans are now calculated. This can take a while, and the interface will update after each phase. But have patience. It seems VMAT plans are very slow. Go get some coffee.
-* Use Export DVHs to export DVHs. They will be exported for all structures and for the robust scenarios of the main plan.
+* Use Export DVHs to export DVHs. DVHs will be exported for the main plan and all phases as well as the robust scenarios of the main plan if they exist. The format is the prefered format for the international Protect Esophagus Trial.
 * The section Errors and messages will write out messages and/or errors.
 * Close the window manually. If there are new plans calculated they have to be saved by the user in the main Eclipse window.
 
