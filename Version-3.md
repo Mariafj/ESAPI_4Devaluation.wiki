@@ -1,18 +1,3 @@
-Updates implemented in 2022
-* Three OARs have been added to the evaluation
-* The UI is updating after each calculation on a 4D phase
-* If a 4D phase has no structure set, it will be created and the BODY structure is created
-* The body structure from the planning CT can be copied to all phases.
-* All overwritten structures can now be copied to the 4D phases and overwritten at the same time.
-* The course name is added to the combo box, making it easier to determine which plan is selected
-* The "edit patient" line has been moved to the button where the changes are made.
-* Sumplans can be selected and evaluated
-
-Updates implemented in 2023
-* Three DVH-points have been added to the header of the DVH-text files
-* The method for rounding of numbers have been improved
-* A small bug leading the script to crash sometimes have been solved.
-
 # Workflow
 * Open a treatment plan and place it in a new course. It is a good idea to have unique names for each phase image, however not necessary.
 * Run the script ...\Evaluering4D.esapi.dll.
